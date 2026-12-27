@@ -1,9 +1,10 @@
 # Rafa314
-**Information Security | AppSec**
+**CyberSec Analyst | AppSec | Pentest**
 
 ---
-* **AppSec:** Integrating automated security testing (SAST/DAST) into CI/CD pipelines and securing APIs.
-* **Vulnerability Management:** Leading end-to-end triage, risk priorization, and infrastructure remediation.
+* **AppSec:** I like to develop and integrate automated security testing into pipelines and securing APIs.
+* **Pentest:** I like to search for new vulnerabilities and often explore new possibilities of attacks.
+* **Vulnerability Management:** I like to Lead end-to-end triage, risk priorization, and infrastructure remediation.
 ---
 
 ### 📊 GitHub Stats
