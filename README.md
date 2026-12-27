@@ -1,8 +1,8 @@
-# Rafael Reis Silva
+# Rafa314
 **Information Security | AppSec**
 
 ---
-* **AppSec & DevSecOps:** Integrating automated security testing (SAST/DAST) into CI/CD pipelines and securing APIs.
+* **AppSec:** Integrating automated security testing (SAST/DAST) into CI/CD pipelines and securing APIs.
 * **Vulnerability Management:** Leading end-to-end triage, risk priorization, and infrastructure remediation.
 ---
 
