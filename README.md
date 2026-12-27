@@ -12,6 +12,5 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafa314&theme=dark" alt="Streak Stats" width="48%" />
 </p>
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=rafa314)](https://github.com/stats-organization/github-stats-extended)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Rafa314&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=4&theme=dark_github)
 
