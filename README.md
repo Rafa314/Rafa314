@@ -8,9 +8,6 @@
 ---
 
 ### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rafa314&theme=dark" alt="Streak Stats" width="48%" />
-</p>
 
 <div align="center">
   <img width="49%" height="195px"
